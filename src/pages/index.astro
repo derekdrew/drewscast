@@ -407,13 +407,16 @@ const latestEpisode = items.length
 
       .wrapped-inner {
         display: grid;
-        grid-template-columns: minmax(0, 340px) 1fr;
-        gap: clamp(28px, 6vw, 72px);
+        grid-template-columns: minmax(0, 260px) 1fr;
+        gap: clamp(28px, 5vw, 56px);
         align-items: center;
       }
 
       .wrapped-art {
         display: block;
+        width: 100%;
+        max-width: 260px;
+        margin-inline: auto;
         overflow: hidden;
         border-radius: 18px;
       }
@@ -470,7 +473,19 @@ const latestEpisode = items.length
         }
 
         .wrapped-art {
-          max-width: 340px;
+          max-width: 210px;
+        }
+
+        .wrapped-copy {
+          text-align: center;
+        }
+
+        .wrapped-copy .section-heading {
+          font-size: clamp(2rem, 8vw, 2.7rem);
+        }
+
+        .wrapped-button {
+          margin-inline: auto;
         }
 
 
