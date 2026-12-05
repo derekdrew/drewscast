@@ -400,6 +400,62 @@ const latestEpisode = items.length
         line-height: 1.45;
       }
 
+      .wrapped {
+        background: #080808;
+        color: #fff;
+      }
+
+      .wrapped-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 340px) 1fr;
+        gap: clamp(28px, 6vw, 72px);
+        align-items: center;
+      }
+
+      .wrapped-art {
+        display: block;
+        overflow: hidden;
+        border-radius: 18px;
+      }
+
+      .wrapped-art img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .wrapped-kicker {
+        margin: 0 0 16px;
+        color: #e8b51e;
+        font-size: .75rem;
+        font-weight: 850;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+      }
+
+      .wrapped-copy .section-heading {
+        margin-bottom: 18px;
+      }
+
+      .wrapped-copy > p:not(.wrapped-kicker) {
+        max-width: 600px;
+        margin: 0 0 24px;
+        color: #d0d0d0;
+        font-size: 1.05rem;
+        line-height: 1.6;
+      }
+
+      .wrapped-button {
+        background: #e8b51e;
+        border-color: #e8b51e;
+        color: #080808;
+      }
+
+      .wrapped-button:hover {
+        background: #f4ca4f;
+        border-color: #f4ca4f;
+      }
+
       footer {
         padding: 45px 0;
       }
@@ -409,6 +465,15 @@ const latestEpisode = items.length
       }
 
       @media (max-width: 800px) {
+        .wrapped-inner {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .wrapped-art {
+          max-width: 340px;
+        }
+
+
         .hero {
           padding: 75px 0 65px;
         }
@@ -717,6 +782,20 @@ const latestEpisode = items.length
           </p>
         </div>
       </section>
+      <section class="wrapped" aria-labelledby="wrapped-heading">
+        <div class="container wrapped-inner">
+          <a class="wrapped-art" href="https://open.spotify.com/show/67py7BCCUDAomXOPEh9pXO" target="_blank" rel="noopener noreferrer" aria-label="Listen to Drewscast on Spotify">
+            <img src="/images/spotify-wrapped-2026.png" alt="Drewscast Spotify Wrapped 2026" loading="lazy" />
+          </a>
+          <div class="wrapped-copy">
+            <p class="wrapped-kicker">Drewscast on Spotify · 2026</p>
+            <h2 class="section-heading" id="wrapped-heading">A little year-end appreciation.</h2>
+            <p>Our Spotify Wrapped is in. Thanks to everyone who pressed play, followed along, and helped Drewscast keep growing. Here's to the stories still ahead.</p>
+            <a class="button wrapped-button" href="https://open.spotify.com/show/67py7BCCUDAomXOPEh9pXO" target="_blank" rel="noopener noreferrer">Listen on Spotify <span aria-hidden="true">&nbsp;↗</span></a>
+          </div>
+        </div>
+      </section>
+
     </main>
 
     <footer>
